@@ -1,0 +1,15 @@
+
+> fitness@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use by process 1892, using available port 3001 instead.
+   ▲ Next.js 16.0.3 (Turbopack)
+   - Local:         http://localhost:3001
+   - Network:       http://10.46.56.11:3001
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1020ms
+ ○ Compiling / ...
+ GET / 200 in 4.8s (compile: 4.5s, render: 332ms)
+^C

@@ -1,0 +1,112 @@
+# 🚀 Quick Start - API Keys Setup (2-Minute Version)
+
+## **Your App Status**
+✅ Code is complete and compiles
+✅ All features are built and ready
+❌ Features don't work → API keys need real values (not placeholders)
+
+---
+
+## **What To Do Right Now** 
+
+### **Option 1: Want Full App Functionality?** (All features)
+1. Get 3 API keys (5 min total):
+   - OpenAI: https://platform.openai.com/account/api-keys
+   - ElevenLabs: https://elevenlabs.io/ (Account → API Keys)
+   - Replicate: https://replicate.com/account
+
+2. Edit `.env.local` - replace placeholder values:
+   ```env
+   NEXT_PUBLIC_OPENAI_API_KEY=sk-your_openai_key_here
+   NEXT_PUBLIC_ELEVENLABS_API_KEY=your_elevenlabs_key_here
+   NEXT_PUBLIC_REPLICATE_API_TOKEN=your_replicate_token_here
+   ```
+
+3. Restart dev server:
+   ```bash
+   npm run dev
+   ```
+
+4. Test at http://localhost:3000 ✓
+
+---
+
+### **Option 2: Want Minimal Setup?** (Just AI plans)
+Only need OpenAI key:
+1. https://platform.openai.com/account/api-keys → Create key
+2. Add to `.env.local`:
+   ```env
+   NEXT_PUBLIC_OPENAI_API_KEY=sk-your_key_here
+   ```
+3. Restart server → Test
+
+**Result:** Workout & diet plans work, voice/images are optional
+
+---
+
+## **API Keys Explanation**
+
+| API | Free Credits | What It Does | Your File |
+|-----|--------------|-------------|-----------|
+| OpenAI | $5 free | Generates workout & diet plans | .env.local |
+| ElevenLabs | 10k chars/month | Text-to-speech narration | .env.local |
+| Replicate | Free credits | AI image generation | .env.local |
+
+---
+
+## **Links to Get Keys**
+
+```
+OpenAI:    https://platform.openai.com/account/api-keys
+           → Click "Create new secret key"
+           → Copy key (starts with sk-)
+
+ElevenLabs: https://elevenlabs.io/
+            → Sign up → Account (left menu) → API Keys
+
+Replicate: https://replicate.com/account
+           → Scroll to "API tokens"
+```
+
+---
+
+## **Troubleshooting**
+
+**"App still doesn't work"**
+- [ ] Did you add real keys (not the placeholder text)?
+- [ ] Did you restart `npm run dev` after editing .env.local?
+- [ ] Open DevTools (F12) → Console → any error messages?
+
+**"Voice feature not working"**
+- [ ] ElevenLabs API key added?
+- [ ] Check browser console for error messages
+
+**"Images not loading"**
+- [ ] Replicate token added?
+- [ ] Images can take 30-60 seconds first time (normal!)
+
+---
+
+## **Files Modified**
+
+- ✅ `src/components/ResultsDisplay.tsx` - Better voice error messages
+- ✅ `src/lib/ai.ts` - Added API key validation
+- ✅ `.env.local` - You'll edit this with real keys
+
+---
+
+## **Testing After Setup**
+
+1. Fill out form → Click "Generate My Fitness Plan"
+2. Should see:
+   - ✓ Workout plan in 10-15 seconds
+   - ✓ Diet plan with meals & macros
+   - ✓ Motivational quote
+   - ✓ Voice button (if ElevenLabs setup)
+   - ✓ Exercise images (if Replicate setup)
+
+---
+
+**Still confused?** → Read `API_SETUP_GUIDE.md` for detailed step-by-step guide!
+
+**Done?** → Use `FEATURE_TESTING_CHECKLIST.md` to verify everything works!
